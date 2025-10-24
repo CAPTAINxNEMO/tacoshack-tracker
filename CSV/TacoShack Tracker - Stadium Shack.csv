@@ -602,42 +602,42 @@ Employees,Supervisor,150,37,0,6845000,45633.33000,4
 Employees,Supervisor,150,38,0,7220000,48133.33000,4
 Employees,Supervisor,150,39,0,7605000,50700.00000,4
 Employees,Supervisor,150,40,0,8000000,53333.33000,4
-Expansion,Expansion 1,NULL,0,1,100000,NULL,0
-Expansion,Expansion 2,NULL,0,1,1000000,NULL,1
-Expansion,Expansion 3,NULL,0,1,5000000,NULL,2
-Expansion,Expansion 4,NULL,0,1,10000000,NULL,3
+Expansion,Expansion 1,0,0,1,100000,0,0
+Expansion,Expansion 2,0,0,1,1000000,0,1
+Expansion,Expansion 3,0,0,1,5000000,0,2
+Expansion,Expansion 4,0,0,1,10000000,0,3
 Location,VIP Suite,1000,0,1,6000000,6000.00000,0
 Shack,Stadium Shack,100,0,1,55000000,550000.00000,0
-Upgrades,Better Appliances,NULL,1,1,1200,NULL,0
-Upgrades,Better Appliances,NULL,2,1,4800,NULL,0
-Upgrades,Better Appliances,NULL,3,1,10800,NULL,0
-Upgrades,Better Appliances,NULL,4,1,19200,NULL,0
-Upgrades,Better Appliances,NULL,5,1,30000,NULL,0
-Upgrades,Better Appliances,NULL,6,1,43200,NULL,0
-Upgrades,Better Appliances,NULL,7,1,58800,NULL,0
-Upgrades,Better Appliances,NULL,8,1,76800,NULL,0
-Upgrades,Better Appliances,NULL,9,1,97200,NULL,1
-Upgrades,Better Appliances,NULL,10,1,120000,NULL,1
-Upgrades,Better Appliances,NULL,11,1,145200,NULL,1
-Upgrades,Better Appliances,NULL,12,1,172800,NULL,1
-Upgrades,Better Appliances,NULL,13,1,202800,NULL,1
-Upgrades,Better Appliances,NULL,14,1,235200,NULL,1
-Upgrades,Better Appliances,NULL,15,1,270000,NULL,1
-Upgrades,Better Appliances,NULL,16,1,307200,NULL,2
-Upgrades,Better Appliances,NULL,17,1,346800,NULL,2
-Upgrades,Better Appliances,NULL,18,1,388800,NULL,2
-Upgrades,Better Appliances,NULL,19,1,433200,NULL,2
-Upgrades,Better Appliances,NULL,20,1,480000,NULL,2
-Upgrades,Better Appliances,NULL,21,1,529200,NULL,2
-Upgrades,Better Appliances,NULL,22,1,580800,NULL,2
-Upgrades,Better Appliances,NULL,23,1,634800,NULL,2
-Upgrades,Better Appliances,NULL,24,1,691200,NULL,2
-Upgrades,Better Appliances,NULL,25,1,750000,NULL,2
-Upgrades,Better Appliances,NULL,26,1,811200,NULL,3
-Upgrades,Better Appliances,NULL,27,1,874800,NULL,3
-Upgrades,Better Appliances,NULL,28,1,940800,NULL,3
-Upgrades,Better Appliances,NULL,29,1,1009200,NULL,3
-Upgrades,Better Appliances,NULL,30,1,1080000,NULL,3
+Upgrades,Better Appliances,0,1,1,1200,0,0
+Upgrades,Better Appliances,0,2,1,4800,0,0
+Upgrades,Better Appliances,0,3,1,10800,0,0
+Upgrades,Better Appliances,0,4,1,19200,0,0
+Upgrades,Better Appliances,0,5,1,30000,0,0
+Upgrades,Better Appliances,0,6,1,43200,0,0
+Upgrades,Better Appliances,0,7,1,58800,0,0
+Upgrades,Better Appliances,0,8,1,76800,0,0
+Upgrades,Better Appliances,0,9,1,97200,0,1
+Upgrades,Better Appliances,0,10,1,120000,0,1
+Upgrades,Better Appliances,0,11,1,145200,0,1
+Upgrades,Better Appliances,0,12,1,172800,0,1
+Upgrades,Better Appliances,0,13,1,202800,0,1
+Upgrades,Better Appliances,0,14,1,235200,0,1
+Upgrades,Better Appliances,0,15,1,270000,0,1
+Upgrades,Better Appliances,0,16,1,307200,0,2
+Upgrades,Better Appliances,0,17,1,346800,0,2
+Upgrades,Better Appliances,0,18,1,388800,0,2
+Upgrades,Better Appliances,0,19,1,433200,0,2
+Upgrades,Better Appliances,0,20,1,480000,0,2
+Upgrades,Better Appliances,0,21,1,529200,0,2
+Upgrades,Better Appliances,0,22,1,580800,0,2
+Upgrades,Better Appliances,0,23,1,634800,0,2
+Upgrades,Better Appliances,0,24,1,691200,0,2
+Upgrades,Better Appliances,0,25,1,750000,0,2
+Upgrades,Better Appliances,0,26,1,811200,0,3
+Upgrades,Better Appliances,0,27,1,874800,0,3
+Upgrades,Better Appliances,0,28,1,940800,0,3
+Upgrades,Better Appliances,0,29,1,1009200,0,3
+Upgrades,Better Appliances,0,30,1,1080000,0,3
 Upgrades,Billboard,35,1,1,1000,28.57143,0
 Upgrades,Billboard,35,2,1,4000,114.28571,0
 Upgrades,Billboard,35,3,1,9000,257.14286,0
@@ -668,41 +668,41 @@ Upgrades,Billboard,35,27,0,729000,20828.57000,4
 Upgrades,Billboard,35,28,0,784000,22400.00000,4
 Upgrades,Billboard,35,29,0,841000,24028.57000,4
 Upgrades,Billboard,35,30,0,900000,25714.29000,4
-Upgrades,Cooler Tip Jar,NULL,1,1,500,NULL,0
-Upgrades,Cooler Tip Jar,NULL,2,1,2000,NULL,0
-Upgrades,Cooler Tip Jar,NULL,3,1,4500,NULL,0
-Upgrades,Cooler Tip Jar,NULL,4,1,8000,NULL,0
-Upgrades,Cooler Tip Jar,NULL,5,1,12500,NULL,0
-Upgrades,Cooler Tip Jar,NULL,6,1,18000,NULL,0
-Upgrades,Cooler Tip Jar,NULL,7,1,24500,NULL,0
-Upgrades,Cooler Tip Jar,NULL,8,1,32000,NULL,0
-Upgrades,Cooler Tip Jar,NULL,9,1,40500,NULL,1
-Upgrades,Cooler Tip Jar,NULL,10,1,50000,NULL,1
-Upgrades,Cooler Tip Jar,NULL,11,1,60500,NULL,1
-Upgrades,Cooler Tip Jar,NULL,12,1,72000,NULL,1
-Upgrades,Cooler Tip Jar,NULL,13,1,84500,NULL,1
-Upgrades,Cooler Tip Jar,NULL,14,1,98000,NULL,1
-Upgrades,Cooler Tip Jar,NULL,15,1,112500,NULL,1
-Upgrades,Cooler Tip Jar,NULL,16,1,128000,NULL,2
-Upgrades,Cooler Tip Jar,NULL,17,1,144500,NULL,2
-Upgrades,Cooler Tip Jar,NULL,18,1,162000,NULL,2
-Upgrades,Cooler Tip Jar,NULL,19,1,180500,NULL,2
-Upgrades,Cooler Tip Jar,NULL,20,1,200000,NULL,2
-Upgrades,Cooler Tip Jar,NULL,21,1,220500,NULL,2
-Upgrades,Cooler Tip Jar,NULL,22,1,242000,NULL,2
-Upgrades,Cooler Tip Jar,NULL,23,1,264500,NULL,2
-Upgrades,Cooler Tip Jar,NULL,24,1,288000,NULL,2
-Upgrades,Cooler Tip Jar,NULL,25,1,312500,NULL,2
-Upgrades,Cooler Tip Jar,NULL,26,1,338000,NULL,2
-Upgrades,Cooler Tip Jar,NULL,27,1,364500,NULL,2
-Upgrades,Cooler Tip Jar,NULL,28,1,392000,NULL,2
-Upgrades,Cooler Tip Jar,NULL,29,1,420500,NULL,2
-Upgrades,Cooler Tip Jar,NULL,30,1,450000,NULL,2
-Upgrades,Cooler Tip Jar,NULL,31,1,480500,NULL,3
-Upgrades,Cooler Tip Jar,NULL,32,1,512000,NULL,3
-Upgrades,Cooler Tip Jar,NULL,33,1,544500,NULL,3
-Upgrades,Cooler Tip Jar,NULL,34,1,578000,NULL,3
-Upgrades,Cooler Tip Jar,NULL,35,1,612500,NULL,3
+Upgrades,Cooler Tip Jar,0,1,1,500,0,0
+Upgrades,Cooler Tip Jar,0,2,1,2000,0,0
+Upgrades,Cooler Tip Jar,0,3,1,4500,0,0
+Upgrades,Cooler Tip Jar,0,4,1,8000,0,0
+Upgrades,Cooler Tip Jar,0,5,1,12500,0,0
+Upgrades,Cooler Tip Jar,0,6,1,18000,0,0
+Upgrades,Cooler Tip Jar,0,7,1,24500,0,0
+Upgrades,Cooler Tip Jar,0,8,1,32000,0,0
+Upgrades,Cooler Tip Jar,0,9,1,40500,0,1
+Upgrades,Cooler Tip Jar,0,10,1,50000,0,1
+Upgrades,Cooler Tip Jar,0,11,1,60500,0,1
+Upgrades,Cooler Tip Jar,0,12,1,72000,0,1
+Upgrades,Cooler Tip Jar,0,13,1,84500,0,1
+Upgrades,Cooler Tip Jar,0,14,1,98000,0,1
+Upgrades,Cooler Tip Jar,0,15,1,112500,0,1
+Upgrades,Cooler Tip Jar,0,16,1,128000,0,2
+Upgrades,Cooler Tip Jar,0,17,1,144500,0,2
+Upgrades,Cooler Tip Jar,0,18,1,162000,0,2
+Upgrades,Cooler Tip Jar,0,19,1,180500,0,2
+Upgrades,Cooler Tip Jar,0,20,1,200000,0,2
+Upgrades,Cooler Tip Jar,0,21,1,220500,0,2
+Upgrades,Cooler Tip Jar,0,22,1,242000,0,2
+Upgrades,Cooler Tip Jar,0,23,1,264500,0,2
+Upgrades,Cooler Tip Jar,0,24,1,288000,0,2
+Upgrades,Cooler Tip Jar,0,25,1,312500,0,2
+Upgrades,Cooler Tip Jar,0,26,1,338000,0,2
+Upgrades,Cooler Tip Jar,0,27,1,364500,0,2
+Upgrades,Cooler Tip Jar,0,28,1,392000,0,2
+Upgrades,Cooler Tip Jar,0,29,1,420500,0,2
+Upgrades,Cooler Tip Jar,0,30,1,450000,0,2
+Upgrades,Cooler Tip Jar,0,31,1,480500,0,3
+Upgrades,Cooler Tip Jar,0,32,1,512000,0,3
+Upgrades,Cooler Tip Jar,0,33,1,544500,0,3
+Upgrades,Cooler Tip Jar,0,34,1,578000,0,3
+Upgrades,Cooler Tip Jar,0,35,1,612500,0,3
 Upgrades,New Furniture,20,1,1,600,30.00000,0
 Upgrades,New Furniture,20,2,1,2400,120.00000,0
 Upgrades,New Furniture,20,3,1,5400,270.00000,0

@@ -25,6 +25,15 @@ beach_data = cursor_object.fetchall()
 cursor_object.execute("SELECT * FROM stadium_shack")
 stadium_data = cursor_object.fetchall()
 
+cursor_object.execute("SELECT * FROM amusement_park_shack")
+amusement_park__data = cursor_object.fetchall()
+
+cursor_object.execute("SELECT * FROM city_shack")
+city_data = cursor_object.fetchall()
+
+cursor_object.execute("SELECT * FROM cantina_shack")
+cantina_data = cursor_object.fetchall()
+
 # for row in taco_data:
 #     print("Category   : ", row["CATEGORY"]) # type: ignore
 #     print("Name       : ", row["NAME"]) # type: ignore
@@ -76,12 +85,42 @@ print(f"Total Number of Owned Items       : {stadium_count}")
 
 print("==============================")
 
+print("Amusement Park Shack Summary")
+amusement_park_cost = sum(row["COST"] for row in amusement_park__data if row["STATUS"] == 1) # type: ignore
+print(f"Total Cost of Owned Items         : {amusement_park_cost}")
+amusement_park_boost = sum(row["BOOST"] for row in amusement_park__data if row["BOOST"] is not None and row["STATUS"] == 1) # type: ignore
+print(f"Total Boost of Owned Items        : {amusement_park_boost}")
+amusement_park_count = sum(1 for row in amusement_park__data if row["STATUS"] == 1) # type: ignore
+print(f"Total Number of Owned Items       : {amusement_park_count}")
+
+print("==============================")
+
+print("City Shack Summary")
+city_cost = sum(row["COST"] for row in city_data if row["STATUS"] == 1) # type: ignore
+print(f"Total Cost of Owned Items         : {city_cost}")
+city_boost = sum(row["BOOST"] for row in city_data if row["BOOST"] is not None and row["STATUS"] == 1) # type: ignore
+print(f"Total Boost of Owned Items        : {city_boost}")
+city_count = sum(1 for row in city_data if row["STATUS"] == 1) # type: ignore
+print(f"Total Number of Owned Items       : {city_count}")
+
+print("==============================")
+
+print("Cantina Shack Summary")
+cantina_cost = sum(row["COST"] for row in cantina_data if row["STATUS"] == 1) # type: ignore
+print(f"Total Cost of Owned Items         : {cantina_cost}")
+cantina_boost = sum(row["BOOST"] for row in cantina_data if row["BOOST"] is not None and row["STATUS"] == 1) # type: ignore
+print(f"Total Boost of Owned Items        : {cantina_boost}")
+cantina_count = sum(1 for row in cantina_data if row["STATUS"] == 1) # type: ignore
+print(f"Total Number of Owned Items       : {cantina_count}")
+
+print("==============================")
+
 print("Grand Total Summary")
-total_cost = taco_cost + mall_cost + beach_cost + stadium_cost
+total_cost = taco_cost + mall_cost + beach_cost + stadium_cost + amusement_park_cost + city_cost + cantina_cost
 print(f"Grand Total Cost of Owned Items   : {total_cost}")
-total_boost = taco_boost + mall_boost + beach_boost + stadium_boost
+total_boost = taco_boost + mall_boost + beach_boost + stadium_boost + amusement_park_boost + city_boost + cantina_boost
 print(f"Grand Total Boost of Owned Items  : {total_boost}")
-total_count = taco_count + mall_count + beach_count + stadium_count
+total_count = taco_count + mall_count + beach_count + stadium_count + amusement_park_count + city_count + cantina_count
 print(f"Grand Total Number of Owned Items : {total_count}")
 
 cursor_object.close()

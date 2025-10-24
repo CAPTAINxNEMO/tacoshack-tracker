@@ -2,36 +2,42 @@ CATEGORY,NAME,BOOST,ITEM_NUM,STATUS,COST,COST_PER_BOOST,EXPANSION
 Advertisements,Advertising Blimp,200,1,1,250000,1250.00000,0
 Advertisements,Advertising Blimp,200,2,1,1000000,5000.00000,1
 Advertisements,Advertising Blimp,200,3,1,2250000,11250.00000,2
+Advertisements,Advertising Blimp,200,4,1,4000000,20000.00000,4
 Advertisements,Email Campaign,30,1,1,1000,33.33333,0
 Advertisements,Email Campaign,30,2,1,4000,133.33333,0
 Advertisements,Email Campaign,30,3,1,9000,300.00000,0
 Advertisements,Email Campaign,30,4,1,16000,533.33333,0
 Advertisements,Email Campaign,30,5,1,25000,833.33333,0
 Advertisements,Email Campaign,30,6,1,36000,1200.00000,0
-Advertisements,Email Campaign,30,7,1,49000,1633.33000,1
-Advertisements,Email Campaign,30,8,1,64000,2133.33000,1
+Advertisements,Email Campaign,30,7,1,49000,1633.33333,1
+Advertisements,Email Campaign,30,8,1,64000,2133.33333,1
 Advertisements,Email Campaign,30,9,1,81000,2700.00000,1
-Advertisements,Email Campaign,30,10,1,100000,3333.33000,1
-Advertisements,Email Campaign,30,11,1,121000,4033.33000,1
+Advertisements,Email Campaign,30,10,1,100000,3333.33333,1
+Advertisements,Email Campaign,30,11,1,121000,4033.33333,1
 Advertisements,Email Campaign,30,12,1,144000,4800.00000,1
-Advertisements,Email Campaign,30,13,1,169000,5633.33000,1
-Advertisements,Email Campaign,30,14,1,196000,6533.33000,1
+Advertisements,Email Campaign,30,13,1,169000,5633.33333,1
+Advertisements,Email Campaign,30,14,1,196000,6533.33333,1
 Advertisements,Email Campaign,30,15,1,225000,7500.00000,1
-Advertisements,Email Campaign,30,16,1,256000,8533.33000,2
-Advertisements,Email Campaign,30,17,1,289000,9633.33000,2
+Advertisements,Email Campaign,30,16,1,256000,8533.33333,2
+Advertisements,Email Campaign,30,17,1,289000,9633.33333,2
 Advertisements,Email Campaign,30,18,1,324000,10800.00000,2
-Advertisements,Email Campaign,30,19,1,361000,12033.33000,2
-Advertisements,Email Campaign,30,20,1,400000,13333.33000,2
+Advertisements,Email Campaign,30,19,1,361000,12033.33333,2
+Advertisements,Email Campaign,30,20,1,400000,13333.33333,2
 Advertisements,Email Campaign,30,21,1,441000,14700.00000,2
-Advertisements,Email Campaign,30,22,1,484000,16133.33000,2
-Advertisements,Email Campaign,30,23,1,529000,17633.33000,2
+Advertisements,Email Campaign,30,22,1,484000,16133.33333,2
+Advertisements,Email Campaign,30,23,1,529000,17633.33333,2
 Advertisements,Email Campaign,30,24,1,576000,19200.00000,2
-Advertisements,Email Campaign,30,25,1,625000,20833.33000,2
-Advertisements,Email Campaign,30,26,1,676000,22533.33000,3
+Advertisements,Email Campaign,30,25,1,625000,20833.33333,2
+Advertisements,Email Campaign,30,26,1,676000,22533.33333,3
 Advertisements,Email Campaign,30,27,1,729000,24300.00000,3
-Advertisements,Email Campaign,30,28,1,784000,26133.33000,3
-Advertisements,Email Campaign,30,29,1,841000,28033.33000,3
+Advertisements,Email Campaign,30,28,1,784000,26133.33333,3
+Advertisements,Email Campaign,30,29,1,841000,28033.33333,3
 Advertisements,Email Campaign,30,30,1,900000,30000.00000,3
+Advertisements,Email Campaign,30,31,1,961000,32033.33333,4
+Advertisements,Email Campaign,30,32,1,1024000,34133.33333,4
+Advertisements,Email Campaign,30,33,1,1089000,36300.00000,4
+Advertisements,Email Campaign,30,34,1,1156000,38533.33333,4
+Advertisements,Email Campaign,30,35,1,1225000,40833.33333,4
 Advertisements,Internet Ad,50,1,1,2000,40.00000,0
 Advertisements,Internet Ad,50,2,1,8000,160.00000,0
 Advertisements,Internet Ad,50,3,1,18000,360.00000,0
@@ -67,6 +73,11 @@ Advertisements,Internet Ad,50,32,1,2048000,40960.00000,3
 Advertisements,Internet Ad,50,33,1,2178000,43560.00000,3
 Advertisements,Internet Ad,50,34,1,2312000,46240.00000,3
 Advertisements,Internet Ad,50,35,1,2450000,49000.00000,3
+Advertisements,Internet Ad,50,36,1,2592000,51840.00000,4
+Advertisements,Internet Ad,50,37,1,2738000,54760.00000,4
+Advertisements,Internet Ad,50,38,1,2888000,57760.00000,4
+Advertisements,Internet Ad,50,39,1,3042000,60840.00000,4
+Advertisements,Internet Ad,50,40,1,3200000,64000.00000,4
 Advertisements,Newspaper Ad,10,1,1,350,35.00000,0
 Advertisements,Newspaper Ad,10,2,1,1400,140.00000,0
 Advertisements,Newspaper Ad,10,3,1,3150,315.00000,0
@@ -102,6 +113,11 @@ Advertisements,Newspaper Ad,10,32,1,358400,35840.00000,3
 Advertisements,Newspaper Ad,10,33,1,381150,38115.00000,3
 Advertisements,Newspaper Ad,10,34,1,404600,40460.00000,3
 Advertisements,Newspaper Ad,10,35,1,428750,42875.00000,3
+Advertisements,Newspaper Ad,10,36,1,453600,45360.00000,4
+Advertisements,Newspaper Ad,10,37,1,479150,47915.00000,4
+Advertisements,Newspaper Ad,10,38,1,505400,50540.00000,4
+Advertisements,Newspaper Ad,10,39,1,532350,53235.00000,4
+Advertisements,Newspaper Ad,10,40,1,560000,56000.00000,4
 Advertisements,Radio Ad,20,1,1,650,32.50000,0
 Advertisements,Radio Ad,20,2,1,2600,130.00000,0
 Advertisements,Radio Ad,20,3,1,5850,292.50000,0
@@ -132,134 +148,154 @@ Advertisements,Radio Ad,20,27,1,473850,23692.50000,3
 Advertisements,Radio Ad,20,28,1,509600,25480.00000,3
 Advertisements,Radio Ad,20,29,1,546650,27332.50000,3
 Advertisements,Radio Ad,20,30,1,585000,29250.00000,3
+Advertisements,Radio Ad,20,31,1,624650,31232.50000,4
+Advertisements,Radio Ad,20,32,1,665600,33280.00000,4
+Advertisements,Radio Ad,20,33,1,707850,35392.50000,4
+Advertisements,Radio Ad,20,34,1,751400,37570.00000,4
+Advertisements,Radio Ad,20,35,1,796250,39812.50000,4
 Advertisements,TV Commercial,160,1,1,5500,34.37500,0
 Advertisements,TV Commercial,160,2,1,22000,137.50000,0
 Advertisements,TV Commercial,160,3,1,49500,309.37500,1
 Advertisements,TV Commercial,160,4,1,88000,550.00000,1
 Advertisements,TV Commercial,160,5,1,137500,859.37500,1
 Advertisements,TV Commercial,160,6,1,198000,1237.50000,2
-Advertisements,TV Commercial,160,7,1,269500,1684.38000,2
+Advertisements,TV Commercial,160,7,1,269500,1684.37500,2
 Advertisements,TV Commercial,160,8,1,352000,2200.00000,2
-Advertisements,TV Commercial,160,9,1,445500,2784.38000,2
+Advertisements,TV Commercial,160,9,1,445500,2784.37500,2
 Advertisements,TV Commercial,160,10,1,550000,3437.50000,2
-Advertisements,TV Commercial,160,11,1,665500,4159.38000,3
+Advertisements,TV Commercial,160,11,1,665500,4159.37500,3
 Advertisements,TV Commercial,160,12,1,792000,4950.00000,3
-Advertisements,TV Commercial,160,13,1,929500,5809.38000,3
+Advertisements,TV Commercial,160,13,1,929500,5809.37500,3
 Advertisements,TV Commercial,160,14,1,1078000,6737.50000,3
-Advertisements,TV Commercial,160,15,1,1237500,7734.38000,3
-Decorations,Fancy Lights,30,1,1,1000,33.33333,0
-Decorations,Fancy Lights,30,2,1,4000,133.33333,0
-Decorations,Fancy Lights,30,3,1,9000,300.00000,0
-Decorations,Fancy Lights,30,4,1,16000,533.33333,0
-Decorations,Fancy Lights,30,5,1,25000,833.33333,0
-Decorations,Fancy Lights,30,6,1,36000,1200.00000,1
-Decorations,Fancy Lights,30,7,1,49000,1633.33000,1
-Decorations,Fancy Lights,30,8,1,64000,2133.33000,1
-Decorations,Fancy Lights,30,9,1,81000,2700.00000,1
-Decorations,Fancy Lights,30,10,1,100000,3333.33000,1
-Decorations,Fancy Lights,30,11,1,121000,4033.33000,2
-Decorations,Fancy Lights,30,12,1,144000,4800.00000,2
-Decorations,Fancy Lights,30,13,1,169000,5633.33000,2
-Decorations,Fancy Lights,30,14,1,196000,6533.33000,2
-Decorations,Fancy Lights,30,15,1,225000,7500.00000,2
-Decorations,Fancy Lights,30,16,1,256000,8533.33000,2
-Decorations,Fancy Lights,30,17,1,289000,9633.33000,2
-Decorations,Fancy Lights,30,18,1,324000,10800.00000,2
-Decorations,Fancy Lights,30,19,1,361000,12033.33000,2
-Decorations,Fancy Lights,30,20,1,400000,13333.33000,2
-Decorations,Fancy Lights,30,21,1,441000,14700.00000,2
-Decorations,Fancy Lights,30,22,1,484000,16133.33000,2
-Decorations,Fancy Lights,30,23,1,529000,17633.33000,2
-Decorations,Fancy Lights,30,24,1,576000,19200.00000,2
-Decorations,Fancy Lights,30,25,1,625000,20833.33000,2
-Decorations,Fancy Lights,30,26,1,676000,22533.33000,3
-Decorations,Fancy Lights,30,27,1,729000,24300.00000,3
-Decorations,Fancy Lights,30,28,1,784000,26133.33000,3
-Decorations,Fancy Lights,30,29,1,841000,28033.33000,3
-Decorations,Fancy Lights,30,30,1,900000,30000.00000,3
-Decorations,Flowers,5,1,1,100,20.00000,0
-Decorations,Flowers,5,2,1,400,80.00000,0
-Decorations,Flowers,5,3,1,900,180.00000,0
-Decorations,Flowers,5,4,1,1600,320.00000,0
-Decorations,Flowers,5,5,1,2500,500.00000,0
-Decorations,Flowers,5,6,1,3600,720.00000,0
-Decorations,Flowers,5,7,1,4900,980.00000,0
-Decorations,Flowers,5,8,1,6400,1280.00000,0
-Decorations,Flowers,5,9,1,8100,1620.00000,0
-Decorations,Flowers,5,10,1,10000,2000.00000,0
-Decorations,Flowers,5,11,1,12100,2420.00000,0
-Decorations,Flowers,5,12,1,14400,2880.00000,0
-Decorations,Flowers,5,13,1,16900,3380.00000,0
-Decorations,Flowers,5,14,1,19600,3920.00000,0
-Decorations,Flowers,5,15,1,22500,4500.00000,0
-Decorations,Flowers,5,16,1,25600,5120.00000,1
-Decorations,Flowers,5,17,1,28900,5780.00000,1
-Decorations,Flowers,5,18,1,32400,6480.00000,1
-Decorations,Flowers,5,19,1,36100,7220.00000,1
-Decorations,Flowers,5,20,1,40000,8000.00000,1
-Decorations,Flowers,5,21,1,44100,8820.00000,1
-Decorations,Flowers,5,22,1,48400,9680.00000,1
-Decorations,Flowers,5,23,1,52900,10580.00000,1
-Decorations,Flowers,5,24,1,57600,11520.00000,1
-Decorations,Flowers,5,25,1,62500,12500.00000,1
-Decorations,Flowers,5,26,1,67600,13520.00000,2
-Decorations,Flowers,5,27,1,72900,14580.00000,2
-Decorations,Flowers,5,28,1,78400,15680.00000,2
-Decorations,Flowers,5,29,1,84100,16820.00000,2
-Decorations,Flowers,5,30,1,90000,18000.00000,2
-Decorations,Flowers,5,31,1,96100,19220.00000,2
-Decorations,Flowers,5,32,1,102400,20480.00000,2
-Decorations,Flowers,5,33,1,108900,21780.00000,2
-Decorations,Flowers,5,34,1,115600,23120.00000,2
-Decorations,Flowers,5,35,1,122500,24500.00000,2
-Decorations,Flowers,5,36,1,129600,25920.00000,3
-Decorations,Flowers,5,37,1,136900,27380.00000,3
-Decorations,Flowers,5,38,1,144400,28880.00000,3
-Decorations,Flowers,5,39,1,152100,30420.00000,3
-Decorations,Flowers,5,40,1,160000,32000.00000,3
-Decorations,Mural,100,1,1,15000,150.00000,0
-Decorations,Mural,100,2,1,60000,600.00000,1
-Decorations,Mural,100,3,1,135000,1350.00000,1
-Decorations,Mural,100,4,1,240000,2400.00000,2
-Decorations,Mural,100,5,1,375000,3750.00000,2
-Decorations,Ornaments,10,1,1,200,20.00000,0
-Decorations,Ornaments,10,2,1,800,80.00000,0
-Decorations,Ornaments,10,3,1,1800,180.00000,0
-Decorations,Ornaments,10,4,1,3200,320.00000,0
-Decorations,Ornaments,10,5,1,5000,500.00000,0
-Decorations,Ornaments,10,6,1,7200,720.00000,0
-Decorations,Ornaments,10,7,1,9800,980.00000,0
-Decorations,Ornaments,10,8,1,12800,1280.00000,0
-Decorations,Ornaments,10,9,1,16200,1620.00000,1
-Decorations,Ornaments,10,10,1,20000,2000.00000,1
-Decorations,Ornaments,10,11,1,24200,2420.00000,1
-Decorations,Ornaments,10,12,1,28800,2880.00000,1
-Decorations,Ornaments,10,13,1,33800,3380.00000,1
-Decorations,Ornaments,10,14,1,39200,3920.00000,1
-Decorations,Ornaments,10,15,1,45000,4500.00000,1
-Decorations,Ornaments,10,16,1,51200,5120.00000,2
-Decorations,Ornaments,10,17,1,57800,5780.00000,2
-Decorations,Ornaments,10,18,1,64800,6480.00000,2
-Decorations,Ornaments,10,19,1,72200,7220.00000,2
-Decorations,Ornaments,10,20,1,80000,8000.00000,2
-Decorations,Ornaments,10,21,1,88200,8820.00000,2
-Decorations,Ornaments,10,22,1,96800,9680.00000,2
-Decorations,Ornaments,10,23,1,105800,10580.00000,2
-Decorations,Ornaments,10,24,1,115200,11520.00000,2
-Decorations,Ornaments,10,25,1,125000,12500.00000,2
-Decorations,Ornaments,10,26,1,135200,13520.00000,2
-Decorations,Ornaments,10,27,1,145800,14580.00000,2
-Decorations,Ornaments,10,28,1,156800,15680.00000,2
-Decorations,Ornaments,10,29,1,168200,16820.00000,2
-Decorations,Ornaments,10,30,1,180000,18000.00000,2
-Decorations,Ornaments,10,31,1,192200,19220.00000,3
-Decorations,Ornaments,10,32,1,204800,20480.00000,3
-Decorations,Ornaments,10,33,1,217800,21780.00000,3
-Decorations,Ornaments,10,34,1,231200,23120.00000,3
-Decorations,Ornaments,10,35,1,245000,24500.00000,3
-Decorations,Taco Statue,400,1,1,500000,1250.00000,0
-Decorations,Taco Statue,400,2,1,2000000,5000.00000,1
-Decorations,Taco Statue,400,3,1,4500000,11250.00000,2
+Advertisements,TV Commercial,160,15,1,1237500,7734.37500,3
+Advertisements,TV Commercial,160,16,1,1408000,8800.00000,4
+Advertisements,TV Commercial,160,17,1,1589500,9934.37500,4
+Advertisements,TV Commercial,160,18,1,1782000,11137.50000,4
+Advertisements,TV Commercial,160,19,1,1985500,12409.37500,4
+Advertisements,TV Commercial,160,20,1,2200000,13750.00000,4
+Decorations,Fish Tanks,125,1,1,20000,160.00000,0
+Decorations,Fish Tanks,125,2,1,80000,640.00000,1
+Decorations,Fish Tanks,125,3,1,180000,1440.00000,1
+Decorations,Fish Tanks,125,4,1,320000,2560.00000,2
+Decorations,Fish Tanks,125,5,1,500000,4000.00000,2
+Decorations,Leis,30,1,1,1500,50.00000,0
+Decorations,Leis,30,2,1,6000,200.00000,0
+Decorations,Leis,30,3,1,13500,450.00000,0
+Decorations,Leis,30,4,1,24000,800.00000,0
+Decorations,Leis,30,5,1,37500,1250.00000,0
+Decorations,Leis,30,6,1,54000,1800.00000,1
+Decorations,Leis,30,7,1,73500,2450.00000,1
+Decorations,Leis,30,8,1,96000,3200.00000,1
+Decorations,Leis,30,9,1,121500,4050.00000,1
+Decorations,Leis,30,10,1,150000,5000.00000,1
+Decorations,Leis,30,11,1,181500,6050.00000,2
+Decorations,Leis,30,12,1,216000,7200.00000,2
+Decorations,Leis,30,13,1,253500,8450.00000,2
+Decorations,Leis,30,14,1,294000,9800.00000,2
+Decorations,Leis,30,15,1,337500,11250.00000,2
+Decorations,Leis,30,16,1,384000,12800.00000,2
+Decorations,Leis,30,17,1,433500,14450.00000,2
+Decorations,Leis,30,18,1,486000,16200.00000,2
+Decorations,Leis,30,19,1,541500,18050.00000,2
+Decorations,Leis,30,20,1,600000,20000.00000,2
+Decorations,Leis,30,21,1,661500,22050.00000,2
+Decorations,Leis,30,22,1,726000,24200.00000,2
+Decorations,Leis,30,23,1,793500,26450.00000,2
+Decorations,Leis,30,24,1,864000,28800.00000,2
+Decorations,Leis,30,25,1,937500,31250.00000,2
+Decorations,Leis,30,26,1,1014000,33800.00000,3
+Decorations,Leis,30,27,1,1093500,36450.00000,3
+Decorations,Leis,30,28,1,1176000,39200.00000,3
+Decorations,Leis,30,29,1,1261500,42050.00000,3
+Decorations,Leis,30,30,1,1350000,45000.00000,3
+Decorations,Leis,30,31,1,1441500,48050.00000,4
+Decorations,Leis,30,32,1,1536000,51200.00000,4
+Decorations,Leis,30,33,1,1633500,54450.00000,4
+Decorations,Leis,30,34,1,1734000,57800.00000,4
+Decorations,Leis,30,35,1,1837500,61250.00000,4
+Decorations,Sea Shells,5,1,1,100,20.00000,0
+Decorations,Sea Shells,5,2,1,400,80.00000,0
+Decorations,Sea Shells,5,3,1,900,180.00000,0
+Decorations,Sea Shells,5,4,1,1600,320.00000,0
+Decorations,Sea Shells,5,5,1,2500,500.00000,0
+Decorations,Sea Shells,5,6,1,3600,720.00000,0
+Decorations,Sea Shells,5,7,1,4900,980.00000,0
+Decorations,Sea Shells,5,8,1,6400,1280.00000,0
+Decorations,Sea Shells,5,9,1,8100,1620.00000,0
+Decorations,Sea Shells,5,10,1,10000,2000.00000,0
+Decorations,Sea Shells,5,11,1,12100,2420.00000,1
+Decorations,Sea Shells,5,12,1,14400,2880.00000,1
+Decorations,Sea Shells,5,13,1,16900,3380.00000,1
+Decorations,Sea Shells,5,14,1,19600,3920.00000,1
+Decorations,Sea Shells,5,15,1,22500,4500.00000,1
+Decorations,Sea Shells,5,16,1,25600,5120.00000,1
+Decorations,Sea Shells,5,17,1,28900,5780.00000,1
+Decorations,Sea Shells,5,18,1,32400,6480.00000,1
+Decorations,Sea Shells,5,19,1,36100,7220.00000,1
+Decorations,Sea Shells,5,20,1,40000,8000.00000,1
+Decorations,Sea Shells,5,21,1,44100,8820.00000,2
+Decorations,Sea Shells,5,22,1,48400,9680.00000,2
+Decorations,Sea Shells,5,23,1,52900,10580.00000,2
+Decorations,Sea Shells,5,24,1,57600,11520.00000,2
+Decorations,Sea Shells,5,25,1,62500,12500.00000,2
+Decorations,Sea Shells,5,26,1,67600,13520.00000,2
+Decorations,Sea Shells,5,27,1,72900,14580.00000,2
+Decorations,Sea Shells,5,28,1,78400,15680.00000,2
+Decorations,Sea Shells,5,29,1,84100,16820.00000,2
+Decorations,Sea Shells,5,30,1,90000,18000.00000,2
+Decorations,Sea Shells,5,31,1,96100,19220.00000,3
+Decorations,Sea Shells,5,32,1,102400,20480.00000,3
+Decorations,Sea Shells,5,33,1,108900,21780.00000,3
+Decorations,Sea Shells,5,34,1,115600,23120.00000,3
+Decorations,Sea Shells,5,35,1,122500,24500.00000,3
+Decorations,Sea Shells,5,36,1,129600,25920.00000,3
+Decorations,Sea Shells,5,37,1,136900,27380.00000,3
+Decorations,Sea Shells,5,38,1,144400,28880.00000,3
+Decorations,Sea Shells,5,39,1,152100,30420.00000,3
+Decorations,Sea Shells,5,40,1,160000,32000.00000,3
+Decorations,Taco Fountain,500,1,1,1500000,3000.00000,0
+Decorations,Taco Fountain,500,2,1,6000000,12000.00000,1
+Decorations,Taco Fountain,500,3,1,13500000,27000.00000,2
+Decorations,Umbrella,10,1,1,250,25.00000,0
+Decorations,Umbrella,10,2,1,1000,100.00000,0
+Decorations,Umbrella,10,3,1,2250,225.00000,0
+Decorations,Umbrella,10,4,1,4000,400.00000,0
+Decorations,Umbrella,10,5,1,6250,625.00000,0
+Decorations,Umbrella,10,6,1,9000,900.00000,0
+Decorations,Umbrella,10,7,1,12250,1225.00000,0
+Decorations,Umbrella,10,8,1,16000,1600.00000,0
+Decorations,Umbrella,10,9,1,20250,2025.00000,1
+Decorations,Umbrella,10,10,1,25000,2500.00000,1
+Decorations,Umbrella,10,11,1,30250,3025.00000,1
+Decorations,Umbrella,10,12,1,36000,3600.00000,1
+Decorations,Umbrella,10,13,1,42250,4225.00000,1
+Decorations,Umbrella,10,14,1,49000,4900.00000,1
+Decorations,Umbrella,10,15,1,56250,5625.00000,1
+Decorations,Umbrella,10,16,1,64000,6400.00000,2
+Decorations,Umbrella,10,17,1,72250,7225.00000,2
+Decorations,Umbrella,10,18,1,81000,8100.00000,2
+Decorations,Umbrella,10,19,1,90250,9025.00000,2
+Decorations,Umbrella,10,20,1,100000,10000.00000,2
+Decorations,Umbrella,10,21,1,110250,11025.00000,2
+Decorations,Umbrella,10,22,1,121000,12100.00000,2
+Decorations,Umbrella,10,23,1,132250,13225.00000,2
+Decorations,Umbrella,10,24,1,144000,14400.00000,2
+Decorations,Umbrella,10,25,1,156250,15625.00000,2
+Decorations,Umbrella,10,26,1,169000,16900.00000,2
+Decorations,Umbrella,10,27,1,182250,18225.00000,2
+Decorations,Umbrella,10,28,1,196000,19600.00000,2
+Decorations,Umbrella,10,29,1,210250,21025.00000,2
+Decorations,Umbrella,10,30,1,225000,22500.00000,2
+Decorations,Umbrella,10,31,1,240250,24025.00000,3
+Decorations,Umbrella,10,32,1,256000,25600.00000,3
+Decorations,Umbrella,10,33,1,272250,27225.00000,3
+Decorations,Umbrella,10,34,1,289000,28900.00000,3
+Decorations,Umbrella,10,35,1,306250,30625.00000,3
+Decorations,Umbrella,10,36,1,324000,32400.00000,4
+Decorations,Umbrella,10,37,1,342250,34225.00000,4
+Decorations,Umbrella,10,38,1,361000,36100.00000,4
+Decorations,Umbrella,10,39,1,380250,38025.00000,4
+Decorations,Umbrella,10,40,1,400000,40000.00000,4
 Employees,Advertiser,20,1,1,700,35.00000,0
 Employees,Advertiser,20,2,1,2800,140.00000,0
 Employees,Advertiser,20,3,1,6300,315.00000,0
@@ -295,6 +331,11 @@ Employees,Advertiser,20,32,1,716800,35840.00000,3
 Employees,Advertiser,20,33,1,762300,38115.00000,3
 Employees,Advertiser,20,34,1,809200,40460.00000,3
 Employees,Advertiser,20,35,1,857500,42875.00000,3
+Employees,Advertiser,20,36,1,907200,45360.00000,4
+Employees,Advertiser,20,37,1,985300,49265.00000,4
+Employees,Advertiser,20,38,1,1010800,50540.00000,4
+Employees,Advertiser,20,39,1,1064700,53235.00000,4
+Employees,Advertiser,20,40,1,1120000,56000.00000,4
 Employees,Apprentice Chef,10,1,1,250,25.00000,0
 Employees,Apprentice Chef,10,2,1,1000,100.00000,0
 Employees,Apprentice Chef,10,3,1,2250,225.00000,0
@@ -330,6 +371,11 @@ Employees,Apprentice Chef,10,32,1,256000,25600.00000,3
 Employees,Apprentice Chef,10,33,1,272250,27225.00000,3
 Employees,Apprentice Chef,10,34,1,289000,28900.00000,3
 Employees,Apprentice Chef,10,35,1,306250,30625.00000,3
+Employees,Apprentice Chef,10,36,1,324000,32400.00000,4
+Employees,Apprentice Chef,10,37,1,342250,34225.00000,4
+Employees,Apprentice Chef,10,38,1,361000,36100.00000,4
+Employees,Apprentice Chef,10,39,1,380250,38025.00000,4
+Employees,Apprentice Chef,10,40,1,400000,40000.00000,4
 Employees,Cook,20,1,1,600,30.00000,0
 Employees,Cook,20,2,1,2400,120.00000,0
 Employees,Cook,20,3,1,5400,270.00000,0
@@ -365,41 +411,51 @@ Employees,Cook,20,32,1,614400,30720.00000,3
 Employees,Cook,20,33,1,653400,32670.00000,3
 Employees,Cook,20,34,1,693600,34680.00000,3
 Employees,Cook,20,35,1,735000,36750.00000,3
+Employees,Cook,20,36,1,777600,38880.00000,4
+Employees,Cook,20,37,1,821400,41070.00000,4
+Employees,Cook,20,38,1,866400,43320.00000,4
+Employees,Cook,20,39,1,912600,45630.00000,4
+Employees,Cook,20,40,1,960000,48000.00000,4
 Employees,Executive Chef,150,1,1,5000,33.33333,0
 Employees,Executive Chef,150,2,1,20000,133.33333,0
 Employees,Executive Chef,150,3,1,45000,300.00000,0
 Employees,Executive Chef,150,4,1,80000,533.33333,0
 Employees,Executive Chef,150,5,1,125000,833.33333,0
 Employees,Executive Chef,150,6,1,180000,1200.00000,0
-Employees,Executive Chef,150,7,1,245000,1633.33000,0
-Employees,Executive Chef,150,8,1,320000,2133.33000,0
+Employees,Executive Chef,150,7,1,245000,1633.33333,0
+Employees,Executive Chef,150,8,1,320000,2133.33333,0
 Employees,Executive Chef,150,9,1,405000,2700.00000,0
-Employees,Executive Chef,150,10,1,500000,3333.33000,0
-Employees,Executive Chef,150,11,1,605000,4033.33000,1
+Employees,Executive Chef,150,10,1,500000,3333.33333,0
+Employees,Executive Chef,150,11,1,605000,4033.33333,1
 Employees,Executive Chef,150,12,1,720000,4800.00000,1
-Employees,Executive Chef,150,13,1,845000,5633.33000,1
-Employees,Executive Chef,150,14,1,980000,6533.33000,1
+Employees,Executive Chef,150,13,1,845000,5633.33333,1
+Employees,Executive Chef,150,14,1,980000,6533.33333,1
 Employees,Executive Chef,150,15,1,1125000,7500.00000,1
-Employees,Executive Chef,150,16,1,1280000,8533.33000,1
-Employees,Executive Chef,150,17,1,1445000,9633.33000,1
+Employees,Executive Chef,150,16,1,1280000,8533.33333,1
+Employees,Executive Chef,150,17,1,1445000,9633.33333,1
 Employees,Executive Chef,150,18,1,1620000,10800.00000,1
-Employees,Executive Chef,150,19,1,1805000,12033.33000,1
-Employees,Executive Chef,150,20,1,2000000,13333.33000,1
+Employees,Executive Chef,150,19,1,1805000,12033.33333,1
+Employees,Executive Chef,150,20,1,2000000,13333.33333,1
 Employees,Executive Chef,150,21,1,2205000,14700.00000,2
-Employees,Executive Chef,150,22,1,2420000,16133.33000,2
-Employees,Executive Chef,150,23,1,2645000,17633.33000,2
+Employees,Executive Chef,150,22,1,2420000,16133.33333,2
+Employees,Executive Chef,150,23,1,2645000,17633.33333,2
 Employees,Executive Chef,150,24,1,2880000,19200.00000,2
-Employees,Executive Chef,150,25,1,3125000,20833.33000,2
-Employees,Executive Chef,150,26,1,3380000,22533.33000,2
+Employees,Executive Chef,150,25,1,3125000,20833.33333,2
+Employees,Executive Chef,150,26,1,3380000,22533.33333,2
 Employees,Executive Chef,150,27,1,3645000,24300.00000,2
-Employees,Executive Chef,150,28,1,3920000,26133.33000,2
-Employees,Executive Chef,150,29,1,4205000,28033.33000,2
+Employees,Executive Chef,150,28,1,3920000,26133.33333,2
+Employees,Executive Chef,150,29,1,4205000,28033.33333,2
 Employees,Executive Chef,150,30,1,4500000,30000.00000,2
-Employees,Executive Chef,150,31,1,4805000,32033.33000,3
-Employees,Executive Chef,150,32,1,5120000,34133.33000,3
+Employees,Executive Chef,150,31,1,4805000,32033.33333,3
+Employees,Executive Chef,150,32,1,5120000,34133.33333,3
 Employees,Executive Chef,150,33,1,5445000,36300.00000,3
-Employees,Executive Chef,150,34,1,5780000,38533.33000,3
-Employees,Executive Chef,150,35,1,6125000,40833.33000,3
+Employees,Executive Chef,150,34,1,5780000,38533.33333,3
+Employees,Executive Chef,150,35,1,6125000,40833.33333,3
+Employees,Executive Chef,150,36,1,6480000,43200.00000,4
+Employees,Executive Chef,150,37,1,6845000,45633.33333,4
+Employees,Executive Chef,150,38,1,7220000,48133.33333,4
+Employees,Executive Chef,150,39,1,7605000,50700.00000,4
+Employees,Executive Chef,150,40,1,8000000,53333.33333,4
 Employees,Greeter,25,1,1,800,32.00000,0
 Employees,Greeter,25,2,1,3200,128.00000,0
 Employees,Greeter,25,3,1,7200,288.00000,0
@@ -435,36 +491,46 @@ Employees,Greeter,25,32,1,819200,32768.00000,3
 Employees,Greeter,25,33,1,871200,34848.00000,3
 Employees,Greeter,25,34,1,924800,36992.00000,3
 Employees,Greeter,25,35,1,980000,39200.00000,3
+Employees,Greeter,25,36,1,1036800,41472.00000,4
+Employees,Greeter,25,37,1,1095200,43808.00000,4
+Employees,Greeter,25,38,1,1155200,46208.00000,4
+Employees,Greeter,25,39,1,1216800,48672.00000,4
+Employees,Greeter,25,40,1,1280000,51200.00000,4
 Employees,Head Chef,65,1,1,2000,30.76923,0
 Employees,Head Chef,65,2,1,8000,123.07692,0
 Employees,Head Chef,65,3,1,18000,276.92308,0
 Employees,Head Chef,65,4,1,32000,492.30769,0
 Employees,Head Chef,65,5,1,50000,769.23077,0
-Employees,Head Chef,65,6,1,72000,1107.69000,0
-Employees,Head Chef,65,7,1,98000,1507.69000,0
-Employees,Head Chef,65,8,1,128000,1969.23000,0
-Employees,Head Chef,65,9,1,162000,2492.31000,1
-Employees,Head Chef,65,10,1,200000,3076.92000,1
-Employees,Head Chef,65,11,1,242000,3723.08000,1
-Employees,Head Chef,65,12,1,288000,4430.77000,1
+Employees,Head Chef,65,6,1,72000,1107.69231,0
+Employees,Head Chef,65,7,1,98000,1507.69231,0
+Employees,Head Chef,65,8,1,128000,1969.23077,0
+Employees,Head Chef,65,9,1,162000,2492.30769,1
+Employees,Head Chef,65,10,1,200000,3076.92308,1
+Employees,Head Chef,65,11,1,242000,3723.07692,1
+Employees,Head Chef,65,12,1,288000,4430.76923,1
 Employees,Head Chef,65,13,1,338000,5200.00000,1
-Employees,Head Chef,65,14,1,392000,6030.77000,1
-Employees,Head Chef,65,15,1,450000,6923.08000,1
-Employees,Head Chef,65,16,1,512000,7876.92000,1
-Employees,Head Chef,65,17,1,578000,8892.31000,1
-Employees,Head Chef,65,18,1,648000,9969.23000,2
-Employees,Head Chef,65,19,1,722000,11107.69000,2
-Employees,Head Chef,65,20,1,800000,12307.69000,2
-Employees,Head Chef,65,21,1,882000,13569.23000,2
-Employees,Head Chef,65,22,1,968000,14892.31000,2
-Employees,Head Chef,65,23,1,1058000,16276.92000,2
-Employees,Head Chef,65,24,1,1152000,17723.08000,2
-Employees,Head Chef,65,25,1,1250000,19230.77000,2
+Employees,Head Chef,65,14,1,392000,6030.76923,1
+Employees,Head Chef,65,15,1,450000,6923.07692,1
+Employees,Head Chef,65,16,1,512000,7876.92308,1
+Employees,Head Chef,65,17,1,578000,8892.30769,1
+Employees,Head Chef,65,18,1,648000,9969.23077,2
+Employees,Head Chef,65,19,1,722000,11107.69231,2
+Employees,Head Chef,65,20,1,800000,12307.69231,2
+Employees,Head Chef,65,21,1,882000,13569.23077,2
+Employees,Head Chef,65,22,1,968000,14892.30769,2
+Employees,Head Chef,65,23,1,1058000,16276.92308,2
+Employees,Head Chef,65,24,1,1152000,17723.07692,2
+Employees,Head Chef,65,25,1,1250000,19230.76923,2
 Employees,Head Chef,65,26,1,1352000,20800.00000,3
-Employees,Head Chef,65,27,1,1458000,22430.77000,3
-Employees,Head Chef,65,28,1,1568000,24123.08000,3
-Employees,Head Chef,65,29,1,1682000,25876.92000,3
-Employees,Head Chef,65,30,1,1800000,27692.31000,3
+Employees,Head Chef,65,27,1,1458000,22430.76923,3
+Employees,Head Chef,65,28,1,1568000,24123.07692,3
+Employees,Head Chef,65,29,1,1682000,25876.92308,3
+Employees,Head Chef,65,30,1,1800000,27692.30769,3
+Employees,Head Chef,65,31,1,1922000,29569.23077,4
+Employees,Head Chef,65,32,1,2048000,31507.69231,4
+Employees,Head Chef,65,33,1,2178000,33507.69231,4
+Employees,Head Chef,65,34,1,2312000,35569.23077,4
+Employees,Head Chef,65,35,1,2450000,37692.30769,4
 Employees,Sous Chef,40,1,1,1200,30.00000,0
 Employees,Sous Chef,40,2,1,4800,120.00000,0
 Employees,Sous Chef,40,3,1,10800,270.00000,0
@@ -500,154 +566,182 @@ Employees,Sous Chef,40,32,1,1228800,30720.00000,3
 Employees,Sous Chef,40,33,1,1306800,32670.00000,3
 Employees,Sous Chef,40,34,1,1387200,34680.00000,3
 Employees,Sous Chef,40,35,1,1470000,36750.00000,3
-Expansion,Expansion 1,NULL,0,1,100000,NULL,0
-Expansion,Expansion 2,NULL,0,1,1000000,NULL,1
-Expansion,Expansion 3,NULL,0,1,5000000,NULL,2
-Location,Taco Truck,1000,0,1,5000000,5000.00000,0
-Shack,Taco Shack,100,0,1,0,0.00000,0
-Taco Truck,Assistant,100,1,1,10000,100.00000,0
-Taco Truck,Assistant,100,2,1,40000,400.00000,0
-Taco Truck,Assistant,100,3,1,90000,900.00000,0
-Taco Truck,Assistant,100,4,1,160000,1600.00000,0
-Taco Truck,Assistant,100,5,1,250000,2500.00000,0
-Taco Truck,Assistant,100,6,1,360000,3600.00000,0
-Taco Truck,Assistant,100,7,1,490000,4900.00000,0
-Taco Truck,Assistant,100,8,1,640000,6400.00000,0
-Taco Truck,Assistant,100,9,1,810000,8100.00000,0
-Taco Truck,Assistant,100,10,1,1000000,10000.00000,0
-Taco Truck,Assistant,100,11,1,1210000,12100.00000,0
-Taco Truck,Assistant,100,12,1,1440000,14400.00000,0
-Taco Truck,Assistant,100,13,1,1690000,16900.00000,0
-Taco Truck,Assistant,100,14,1,1960000,19600.00000,0
-Taco Truck,Assistant,100,15,1,2250000,22500.00000,0
-Taco Truck,Engine,1000,1,1,1000000,1000.00000,0
-Taco Truck,Engine,1000,2,1,4000000,4000.00000,0
-Taco Truck,Engine,1000,3,1,9000000,9000.00000,0
-Taco Truck,Kitchen,400,1,1,100000,250.00000,0
-Taco Truck,Kitchen,400,2,1,400000,1000.00000,0
-Taco Truck,Kitchen,400,3,1,900000,2250.00000,0
-Taco Truck,Kitchen,400,4,1,1600000,4000.00000,0
-Taco Truck,Kitchen,400,5,1,2500000,6250.00000,0
-Taco Truck,Register,50,1,1,5000,100.00000,0
-Taco Truck,Register,50,2,1,20000,400.00000,0
-Taco Truck,Register,50,3,1,45000,900.00000,0
-Taco Truck,Register,50,4,1,80000,1600.00000,0
-Taco Truck,Register,50,5,1,125000,2500.00000,0
-Taco Truck,Register,50,6,1,180000,3600.00000,0
-Taco Truck,Register,50,7,1,245000,4900.00000,0
-Taco Truck,Register,50,8,1,320000,6400.00000,0
-Taco Truck,Register,50,9,1,405000,8100.00000,0
-Taco Truck,Register,50,10,1,500000,10000.00000,0
-Taco Truck,Register,50,11,1,605000,12100.00000,0
-Taco Truck,Register,50,12,1,720000,14400.00000,0
-Taco Truck,Register,50,13,1,845000,16900.00000,0
-Taco Truck,Register,50,14,1,980000,19600.00000,0
-Taco Truck,Register,50,15,1,1125000,22500.00000,0
-Taco Truck,Register,50,16,1,1280000,25600.00000,0
-Taco Truck,Register,50,17,1,1445000,28900.00000,0
-Taco Truck,Register,50,18,1,1620000,32400.00000,0
-Taco Truck,Register,50,19,1,1805000,36100.00000,0
-Taco Truck,Register,50,20,1,2000000,40000.00000,0
-Taco Truck,Truck Driver,250,1,1,25000,100.00000,0
-Taco Truck,Truck Driver,250,2,1,100000,400.00000,0
-Taco Truck,Truck Driver,250,3,1,225000,900.00000,0
-Taco Truck,Truck Driver,250,4,1,400000,1600.00000,0
-Taco Truck,Truck Driver,250,5,1,625000,2500.00000,0
-Taco Truck,Truck Driver,250,6,1,900000,3600.00000,0
-Taco Truck,Truck Driver,250,7,1,1225000,4900.00000,0
-Taco Truck,Truck Driver,250,8,1,1600000,6400.00000,0
-Taco Truck,Truck Driver,250,9,1,2025000,8100.00000,0
-Taco Truck,Truck Driver,250,10,1,2500000,10000.00000,0
-Upgrades,Better Appliances,NULL,1,1,1200,NULL,0
-Upgrades,Better Appliances,NULL,2,1,4800,NULL,0
-Upgrades,Better Appliances,NULL,3,1,10800,NULL,0
-Upgrades,Better Appliances,NULL,4,1,19200,NULL,0
-Upgrades,Better Appliances,NULL,5,1,30000,NULL,0
-Upgrades,Better Appliances,NULL,6,1,43200,NULL,0
-Upgrades,Better Appliances,NULL,7,1,58800,NULL,0
-Upgrades,Better Appliances,NULL,8,1,76800,NULL,0
-Upgrades,Better Appliances,NULL,9,1,97200,NULL,1
-Upgrades,Better Appliances,NULL,10,1,120000,NULL,1
-Upgrades,Better Appliances,NULL,11,1,145200,NULL,1
-Upgrades,Better Appliances,NULL,12,1,172800,NULL,1
-Upgrades,Better Appliances,NULL,13,1,202800,NULL,1
-Upgrades,Better Appliances,NULL,14,1,235200,NULL,1
-Upgrades,Better Appliances,NULL,15,1,270000,NULL,1
-Upgrades,Better Appliances,NULL,16,1,307200,NULL,2
-Upgrades,Better Appliances,NULL,17,1,346800,NULL,2
-Upgrades,Better Appliances,NULL,18,1,388800,NULL,2
-Upgrades,Better Appliances,NULL,19,1,433200,NULL,2
-Upgrades,Better Appliances,NULL,20,1,480000,NULL,2
-Upgrades,Better Appliances,NULL,21,1,529200,NULL,2
-Upgrades,Better Appliances,NULL,22,1,580800,NULL,2
-Upgrades,Better Appliances,NULL,23,1,634800,NULL,2
-Upgrades,Better Appliances,NULL,24,1,691200,NULL,2
-Upgrades,Better Appliances,NULL,25,1,750000,NULL,2
-Upgrades,Better Appliances,NULL,26,1,811200,NULL,3
-Upgrades,Better Appliances,NULL,27,1,874800,NULL,3
-Upgrades,Better Appliances,NULL,28,1,940800,NULL,3
-Upgrades,Better Appliances,NULL,29,1,1009200,NULL,3
-Upgrades,Better Appliances,NULL,30,1,1080000,NULL,3
+Employees,Sous Chef,40,36,1,1555200,38880.00000,4
+Employees,Sous Chef,40,37,1,1642800,41070.00000,4
+Employees,Sous Chef,40,38,1,1732800,43320.00000,4
+Employees,Sous Chef,40,39,1,1825200,45630.00000,4
+Employees,Sous Chef,40,40,1,1920000,48000.00000,4
+Expansion,Expansion 1,0,0,1,100000,0.00000,0
+Expansion,Expansion 2,0,0,1,1000000,0.00000,1
+Expansion,Expansion 3,0,0,1,5000000,0.00000,2
+Expansion,Expansion 4,0,0,1,10000000,0.00000,3
+Ice Cream Stand,Decals,50,1,1,5000,100.00000,0
+Ice Cream Stand,Decals,50,2,1,20000,400.00000,0
+Ice Cream Stand,Decals,50,3,1,45000,900.00000,0
+Ice Cream Stand,Decals,50,4,1,80000,1600.00000,0
+Ice Cream Stand,Decals,50,5,1,125000,2500.00000,0
+Ice Cream Stand,Decals,50,6,1,180000,3600.00000,0
+Ice Cream Stand,Decals,50,7,1,245000,4900.00000,0
+Ice Cream Stand,Decals,50,8,1,320000,6400.00000,0
+Ice Cream Stand,Decals,50,9,1,405000,8100.00000,0
+Ice Cream Stand,Decals,50,10,1,500000,10000.00000,0
+Ice Cream Stand,Decals,50,11,1,605000,12100.00000,0
+Ice Cream Stand,Decals,50,12,1,720000,14400.00000,0
+Ice Cream Stand,Decals,50,13,1,845000,16900.00000,0
+Ice Cream Stand,Decals,50,14,1,980000,19600.00000,0
+Ice Cream Stand,Decals,50,15,1,1125000,22500.00000,0
+Ice Cream Stand,Decals,50,16,1,1280000,25600.00000,0
+Ice Cream Stand,Decals,50,17,1,1445000,28900.00000,0
+Ice Cream Stand,Decals,50,18,1,1620000,32400.00000,0
+Ice Cream Stand,Decals,50,19,1,1805000,36100.00000,0
+Ice Cream Stand,Decals,50,20,1,2000000,40000.00000,0
+Ice Cream Stand,Decals,50,21,1,2205000,44100.00000,0
+Ice Cream Stand,Decals,50,22,1,2420000,48400.00000,0
+Ice Cream Stand,Decals,50,23,1,2645000,52900.00000,0
+Ice Cream Stand,Decals,50,24,1,2880000,57600.00000,0
+Ice Cream Stand,Decals,50,25,1,3125000,62500.00000,0
+Ice Cream Stand,Freezer,750,1,1,750000,1000.00000,0
+Ice Cream Stand,Freezer,750,2,1,3000000,4000.00000,0
+Ice Cream Stand,Freezer,750,3,1,6750000,9000.00000,0
+Ice Cream Stand,Freezer,750,4,1,12000000,16000.00000,0
+Ice Cream Stand,Freezer,750,5,1,18750000,25000.00000,0
+Ice Cream Stand,Freezer,750,6,1,27000000,36000.00000,0
+Ice Cream Stand,Freezer,750,7,1,36750000,49000.00000,0
+Ice Cream Stand,Freezer,750,8,1,48000000,64000.00000,0
+Ice Cream Stand,Freezer,750,9,1,60750000,81000.00000,0
+Ice Cream Stand,Freezer,750,10,1,75000000,100000.00000,0
+Ice Cream Stand,Mixers,250,1,1,25000,100.00000,0
+Ice Cream Stand,Mixers,250,2,1,100000,400.00000,0
+Ice Cream Stand,Mixers,250,3,1,225000,900.00000,0
+Ice Cream Stand,Mixers,250,4,1,400000,1600.00000,0
+Ice Cream Stand,Mixers,250,5,1,625000,2500.00000,0
+Ice Cream Stand,Mixers,250,6,1,900000,3600.00000,0
+Ice Cream Stand,Mixers,250,7,1,1225000,4900.00000,0
+Ice Cream Stand,Mixers,250,8,1,1600000,6400.00000,0
+Ice Cream Stand,Mixers,250,9,1,2025000,8100.00000,0
+Ice Cream Stand,Mixers,250,10,1,2500000,10000.00000,0
+Ice Cream Stand,Mixers,250,11,1,3025000,12100.00000,0
+Ice Cream Stand,Mixers,250,12,1,3600000,14400.00000,0
+Ice Cream Stand,Mixers,250,13,1,4225000,16900.00000,0
+Ice Cream Stand,Mixers,250,14,1,4900000,19600.00000,0
+Ice Cream Stand,Mixers,250,15,1,5625000,22500.00000,0
+Ice Cream Stand,Servers,400,1,1,150000,375.00000,0
+Ice Cream Stand,Servers,400,2,1,600000,1500.00000,0
+Ice Cream Stand,Servers,400,3,1,1350000,3375.00000,0
+Ice Cream Stand,Servers,400,4,1,2400000,6000.00000,0
+Ice Cream Stand,Servers,400,5,1,3750000,9375.00000,0
+Ice Cream Stand,Wheels,100,1,1,8500,85.00000,0
+Ice Cream Stand,Wheels,100,2,1,34000,340.00000,0
+Ice Cream Stand,Wheels,100,3,1,76500,765.00000,0
+Ice Cream Stand,Wheels,100,4,1,136000,1360.00000,0
+Ice Cream Stand,Wheels,100,5,1,212500,2125.00000,0
+Ice Cream Stand,Wheels,100,6,1,306000,3060.00000,0
+Ice Cream Stand,Wheels,100,7,1,416500,4165.00000,0
+Ice Cream Stand,Wheels,100,8,1,544000,5440.00000,0
+Ice Cream Stand,Wheels,100,9,1,688500,6885.00000,0
+Ice Cream Stand,Wheels,100,10,1,850000,8500.00000,0
+Ice Cream Stand,Wheels,100,11,1,1028500,10285.00000,0
+Ice Cream Stand,Wheels,100,12,1,1224000,12240.00000,0
+Ice Cream Stand,Wheels,100,13,1,1436500,14365.00000,0
+Ice Cream Stand,Wheels,100,14,1,1666000,16660.00000,0
+Ice Cream Stand,Wheels,100,15,1,1912500,19125.00000,0
+Location,Ice Cream Stand,1000,0,1,2000000,2000.00000,0
+Shack,Beach Shack,100,0,1,50000000,500000.00000,0
+Upgrades,Better Appliances,0,1,1,1200,0.00000,0
+Upgrades,Better Appliances,0,2,1,4800,0.00000,0
+Upgrades,Better Appliances,0,3,1,10800,0.00000,0
+Upgrades,Better Appliances,0,4,1,19200,0.00000,0
+Upgrades,Better Appliances,0,5,1,30000,0.00000,0
+Upgrades,Better Appliances,0,6,1,43200,0.00000,0
+Upgrades,Better Appliances,0,7,1,58800,0.00000,0
+Upgrades,Better Appliances,0,8,1,76800,0.00000,0
+Upgrades,Better Appliances,0,9,1,97200,0.00000,1
+Upgrades,Better Appliances,0,10,1,120000,0.00000,1
+Upgrades,Better Appliances,0,11,1,145200,0.00000,1
+Upgrades,Better Appliances,0,12,1,172800,0.00000,1
+Upgrades,Better Appliances,0,13,1,202800,0.00000,1
+Upgrades,Better Appliances,0,14,1,235200,0.00000,1
+Upgrades,Better Appliances,0,15,1,270000,0.00000,1
+Upgrades,Better Appliances,0,16,1,307200,0.00000,2
+Upgrades,Better Appliances,0,17,1,346800,0.00000,2
+Upgrades,Better Appliances,0,18,1,388800,0.00000,2
+Upgrades,Better Appliances,0,19,1,433200,0.00000,2
+Upgrades,Better Appliances,0,20,1,480000,0.00000,2
+Upgrades,Better Appliances,0,21,1,529200,0.00000,2
+Upgrades,Better Appliances,0,22,1,580800,0.00000,2
+Upgrades,Better Appliances,0,23,1,634800,0.00000,2
+Upgrades,Better Appliances,0,24,1,691200,0.00000,2
+Upgrades,Better Appliances,0,25,1,750000,0.00000,2
+Upgrades,Better Appliances,0,26,1,811200,0.00000,3
+Upgrades,Better Appliances,0,27,1,874800,0.00000,3
+Upgrades,Better Appliances,0,28,1,940800,0.00000,3
+Upgrades,Better Appliances,0,29,1,1009200,0.00000,3
+Upgrades,Better Appliances,0,30,1,1080000,0.00000,3
 Upgrades,Billboard,35,1,1,1000,28.57143,0
 Upgrades,Billboard,35,2,1,4000,114.28571,0
 Upgrades,Billboard,35,3,1,9000,257.14286,0
 Upgrades,Billboard,35,4,1,16000,457.14286,0
 Upgrades,Billboard,35,5,1,25000,714.28571,0
-Upgrades,Billboard,35,6,1,36000,1028.57000,0
+Upgrades,Billboard,35,6,1,36000,1028.57143,0
 Upgrades,Billboard,35,7,1,49000,1400.00000,0
-Upgrades,Billboard,35,8,1,64000,1828.57000,0
-Upgrades,Billboard,35,9,1,81000,2314.29000,0
-Upgrades,Billboard,35,10,1,100000,2857.14000,0
-Upgrades,Billboard,35,11,1,121000,3457.14000,1
-Upgrades,Billboard,35,12,1,144000,4114.29000,1
-Upgrades,Billboard,35,13,1,169000,4828.57000,1
+Upgrades,Billboard,35,8,1,64000,1828.57143,0
+Upgrades,Billboard,35,9,1,81000,2314.28571,0
+Upgrades,Billboard,35,10,1,100000,2857.14286,0
+Upgrades,Billboard,35,11,1,121000,3457.14286,1
+Upgrades,Billboard,35,12,1,144000,4114.28571,1
+Upgrades,Billboard,35,13,1,169000,4828.57143,1
 Upgrades,Billboard,35,14,1,196000,5600.00000,1
-Upgrades,Billboard,35,15,1,225000,6428.57000,1
-Upgrades,Billboard,35,16,1,256000,7314.29000,2
-Upgrades,Billboard,35,17,1,289000,8257.14000,2
-Upgrades,Billboard,35,18,1,324000,9257.14000,2
-Upgrades,Billboard,35,19,1,361000,10314.29000,2
-Upgrades,Billboard,35,20,1,400000,11428.57000,2
+Upgrades,Billboard,35,15,1,225000,6428.57143,1
+Upgrades,Billboard,35,16,1,256000,7314.28571,2
+Upgrades,Billboard,35,17,1,289000,8257.14286,2
+Upgrades,Billboard,35,18,1,324000,9257.14286,2
+Upgrades,Billboard,35,19,1,361000,10314.28571,2
+Upgrades,Billboard,35,20,1,400000,11428.57143,2
 Upgrades,Billboard,35,21,1,441000,12600.00000,3
-Upgrades,Billboard,35,22,1,484000,13828.57000,3
-Upgrades,Billboard,35,23,1,529000,15114.29000,3
-Upgrades,Billboard,35,24,1,576000,16457.14000,3
-Upgrades,Billboard,35,25,1,625000,17857.14000,3
-Upgrades,Cooler Tip Jar,NULL,1,1,500,NULL,0
-Upgrades,Cooler Tip Jar,NULL,2,1,2000,NULL,0
-Upgrades,Cooler Tip Jar,NULL,3,1,4500,NULL,0
-Upgrades,Cooler Tip Jar,NULL,4,1,8000,NULL,0
-Upgrades,Cooler Tip Jar,NULL,5,1,12500,NULL,0
-Upgrades,Cooler Tip Jar,NULL,6,1,18000,NULL,0
-Upgrades,Cooler Tip Jar,NULL,7,1,24500,NULL,0
-Upgrades,Cooler Tip Jar,NULL,8,1,32000,NULL,0
-Upgrades,Cooler Tip Jar,NULL,9,1,40500,NULL,1
-Upgrades,Cooler Tip Jar,NULL,10,1,50000,NULL,1
-Upgrades,Cooler Tip Jar,NULL,11,1,60500,NULL,1
-Upgrades,Cooler Tip Jar,NULL,12,1,72000,NULL,1
-Upgrades,Cooler Tip Jar,NULL,13,1,84500,NULL,1
-Upgrades,Cooler Tip Jar,NULL,14,1,98000,NULL,1
-Upgrades,Cooler Tip Jar,NULL,15,1,112500,NULL,1
-Upgrades,Cooler Tip Jar,NULL,16,1,128000,NULL,2
-Upgrades,Cooler Tip Jar,NULL,17,1,144500,NULL,2
-Upgrades,Cooler Tip Jar,NULL,18,1,162000,NULL,2
-Upgrades,Cooler Tip Jar,NULL,19,1,180500,NULL,2
-Upgrades,Cooler Tip Jar,NULL,20,1,200000,NULL,2
-Upgrades,Cooler Tip Jar,NULL,21,1,220500,NULL,2
-Upgrades,Cooler Tip Jar,NULL,22,1,242000,NULL,2
-Upgrades,Cooler Tip Jar,NULL,23,1,264500,NULL,2
-Upgrades,Cooler Tip Jar,NULL,24,1,288000,NULL,2
-Upgrades,Cooler Tip Jar,NULL,25,1,312500,NULL,2
-Upgrades,Cooler Tip Jar,NULL,26,1,338000,NULL,2
-Upgrades,Cooler Tip Jar,NULL,27,1,364500,NULL,2
-Upgrades,Cooler Tip Jar,NULL,28,1,392000,NULL,2
-Upgrades,Cooler Tip Jar,NULL,29,1,420500,NULL,2
-Upgrades,Cooler Tip Jar,NULL,30,1,450000,NULL,2
-Upgrades,Cooler Tip Jar,NULL,31,1,480500,NULL,3
-Upgrades,Cooler Tip Jar,NULL,32,1,512000,NULL,3
-Upgrades,Cooler Tip Jar,NULL,33,1,544500,NULL,3
-Upgrades,Cooler Tip Jar,NULL,34,1,578000,NULL,3
-Upgrades,Cooler Tip Jar,NULL,35,1,612500,NULL,3
+Upgrades,Billboard,35,22,1,484000,13828.57143,3
+Upgrades,Billboard,35,23,1,529000,15114.28571,3
+Upgrades,Billboard,35,24,1,576000,16457.14286,3
+Upgrades,Billboard,35,25,1,625000,17857.14286,3
+Upgrades,Billboard,35,26,1,676000,19314.28571,4
+Upgrades,Billboard,35,27,1,729000,20828.57143,4
+Upgrades,Billboard,35,28,1,784000,22400.00000,4
+Upgrades,Billboard,35,29,1,841000,24028.57143,4
+Upgrades,Billboard,35,30,1,900000,25714.28571,4
+Upgrades,Cooler Tip Jar,0,1,1,500,0.00000,0
+Upgrades,Cooler Tip Jar,0,2,1,2000,0.00000,0
+Upgrades,Cooler Tip Jar,0,3,1,4500,0.00000,0
+Upgrades,Cooler Tip Jar,0,4,1,8000,0.00000,0
+Upgrades,Cooler Tip Jar,0,5,1,12500,0.00000,0
+Upgrades,Cooler Tip Jar,0,6,1,18000,0.00000,0
+Upgrades,Cooler Tip Jar,0,7,1,24500,0.00000,0
+Upgrades,Cooler Tip Jar,0,8,1,32000,0.00000,0
+Upgrades,Cooler Tip Jar,0,9,1,40500,0.00000,1
+Upgrades,Cooler Tip Jar,0,10,1,50000,0.00000,1
+Upgrades,Cooler Tip Jar,0,11,1,60500,0.00000,1
+Upgrades,Cooler Tip Jar,0,12,1,72000,0.00000,1
+Upgrades,Cooler Tip Jar,0,13,1,84500,0.00000,1
+Upgrades,Cooler Tip Jar,0,14,1,98000,0.00000,1
+Upgrades,Cooler Tip Jar,0,15,1,112500,0.00000,1
+Upgrades,Cooler Tip Jar,0,16,1,128000,0.00000,2
+Upgrades,Cooler Tip Jar,0,17,1,144500,0.00000,2
+Upgrades,Cooler Tip Jar,0,18,1,162000,0.00000,2
+Upgrades,Cooler Tip Jar,0,19,1,180500,0.00000,2
+Upgrades,Cooler Tip Jar,0,20,1,200000,0.00000,2
+Upgrades,Cooler Tip Jar,0,21,1,220500,0.00000,2
+Upgrades,Cooler Tip Jar,0,22,1,242000,0.00000,2
+Upgrades,Cooler Tip Jar,0,23,1,264500,0.00000,2
+Upgrades,Cooler Tip Jar,0,24,1,288000,0.00000,2
+Upgrades,Cooler Tip Jar,0,25,1,312500,0.00000,2
+Upgrades,Cooler Tip Jar,0,26,1,338000,0.00000,2
+Upgrades,Cooler Tip Jar,0,27,1,364500,0.00000,2
+Upgrades,Cooler Tip Jar,0,28,1,392000,0.00000,2
+Upgrades,Cooler Tip Jar,0,29,1,420500,0.00000,2
+Upgrades,Cooler Tip Jar,0,30,1,450000,0.00000,2
+Upgrades,Cooler Tip Jar,0,31,1,480500,0.00000,3
+Upgrades,Cooler Tip Jar,0,32,1,512000,0.00000,3
+Upgrades,Cooler Tip Jar,0,33,1,544500,0.00000,3
+Upgrades,Cooler Tip Jar,0,34,1,578000,0.00000,3
+Upgrades,Cooler Tip Jar,0,35,1,612500,0.00000,3
 Upgrades,New Furniture,20,1,1,600,30.00000,0
 Upgrades,New Furniture,20,2,1,2400,120.00000,0
 Upgrades,New Furniture,20,3,1,5400,270.00000,0
@@ -678,6 +772,11 @@ Upgrades,New Furniture,20,27,1,437400,21870.00000,3
 Upgrades,New Furniture,20,28,1,470400,23520.00000,3
 Upgrades,New Furniture,20,29,1,504600,25230.00000,3
 Upgrades,New Furniture,20,30,1,540000,27000.00000,3
+Upgrades,New Furniture,20,31,1,576600,28830.00000,4
+Upgrades,New Furniture,20,32,1,614400,30720.00000,4
+Upgrades,New Furniture,20,33,1,653400,32670.00000,4
+Upgrades,New Furniture,20,34,1,693600,34680.00000,4
+Upgrades,New Furniture,20,35,1,735000,36750.00000,4
 Upgrades,New Paint,10,1,1,250,25.00000,0
 Upgrades,New Paint,10,2,1,1000,100.00000,0
 Upgrades,New Paint,10,3,1,2250,225.00000,0
@@ -713,6 +812,11 @@ Upgrades,New Paint,10,32,1,256000,25600.00000,3
 Upgrades,New Paint,10,33,1,272250,27225.00000,3
 Upgrades,New Paint,10,34,1,289000,28900.00000,3
 Upgrades,New Paint,10,35,1,306250,30625.00000,3
+Upgrades,New Paint,10,36,1,324000,32400.00000,4
+Upgrades,New Paint,10,37,1,342250,34225.00000,4
+Upgrades,New Paint,10,38,1,361000,36100.00000,4
+Upgrades,New Paint,10,39,1,380250,38025.00000,4
+Upgrades,New Paint,10,40,1,400000,40000.00000,4
 Upgrades,Nicer Bathrooms,25,1,1,800,32.00000,0
 Upgrades,Nicer Bathrooms,25,2,1,3200,128.00000,0
 Upgrades,Nicer Bathrooms,25,3,1,7200,288.00000,0
@@ -743,3 +847,8 @@ Upgrades,Nicer Bathrooms,25,27,1,583200,23328.00000,3
 Upgrades,Nicer Bathrooms,25,28,1,627200,25088.00000,3
 Upgrades,Nicer Bathrooms,25,29,1,672800,26912.00000,3
 Upgrades,Nicer Bathrooms,25,30,1,720000,28800.00000,3
+Upgrades,Nicer Bathrooms,25,31,1,768800,30752.00000,4
+Upgrades,Nicer Bathrooms,25,32,1,819200,32768.00000,4
+Upgrades,Nicer Bathrooms,25,33,1,871200,34848.00000,4
+Upgrades,Nicer Bathrooms,25,34,1,924800,36992.00000,4
+Upgrades,Nicer Bathrooms,25,35,1,980000,39200.00000,4
